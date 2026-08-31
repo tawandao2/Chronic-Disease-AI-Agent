@@ -2,7 +2,7 @@
 
 A natural-language agent for exploring U.S. chronic disease data. Ask a plain-English question, and the agent (powered by Google's Gemini) figures out how to filter and summarize the underlying CDC dataset, then answers with real numbers and a chart.
 
-![Demo](assets/demo.gif)
+![Demo](demo.gif)
 
 ## How it works
 
@@ -66,10 +66,8 @@ CDC U.S. Chronic Disease Indicators (2019-2022), filtered to five topics: Diabet
 ```
 app.py
 requirements.txt
-data/
-  chronic_disease_indicators.csv
-assets/
-  demo.gif
+chronic_disease_indicators.csv
+demo.gif
 ```
 
 ## Author
